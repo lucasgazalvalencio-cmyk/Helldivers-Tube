@@ -1,0 +1,163 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Orbitron', sans-serif;
+  background-color: #0b0c10;
+  color: #c5c6c7;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #1f2833;
+  border-bottom: 3px solid #66fcf1;
+}
+
+.logo {
+  font-size: 1.8rem;
+  color: #66fcf1;
+  font-weight: 700;
+}
+
+.site-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.site-nav a {
+  padding: 0.5rem;
+  color: #c5c6c7;
+  transition: color 0.3s;
+}
+
+.site-nav a:hover {
+  color: #66fcf1;
+}
+
+.content {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+/* Vídeos */
+.videos-section h2 {
+  font-size: 2.2rem;
+  color: #66fcf1;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.videos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+}
+
+.video-card {
+  background-color: #1f2833;
+  border: 2px solid #45a29e;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.3s, border-color 0.3s;
+}
+
+.video-card:hover {
+  transform: translateY(-5px);
+  border-color: #66fcf1;
+}
+
+.video-card iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  display: block;
+}
+
+.video-card h3 {
+  padding: 1rem;
+  font-size: 1.1rem;
+  color: #c5c6c7;
+  text-align: center;
+}
+
+/* Seções gerais */
+.about-section,
+.strategy-section {
+  max-width: 1200px;
+  margin: 3rem auto;
+  padding: 0 1rem;
+}
+
+.about-section h2,
+.strategy-section h2 {
+  font-size: 2rem;
+  color: #66fcf1;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.about-section p {
+  font-size: 1.1rem;
+  text-align: center;
+  color: #c5c6c7;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Estratégias */
+.strategy-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.strategy-card {
+  background-color: #1f2833;
+  border: 2px solid #45a29e;
+  border-radius: 8px;
+  padding: 1rem;
+  transition: transform 0.3s, border-color 0.3s;
+}
+
+.strategy-card:hover {
+  transform: translateY(-5px);
+  border-color: #66fcf1;
+}
+
+.strategy-card h3 {
+  color: #66fcf1;
+  margin-bottom: 0.5rem;
+}
+
+.strategy-card p {
+  color: #c5c6c7;
+}
+
+/* Rodapé */
+.site-footer {
+  background-color: #1f2833;
+  padding: 1.5rem;
+  text-align: center;
+  border-top: 3px solid #66fcf1;
+  margin-top: 2rem;
+}
+
+.site-footer p {
+  margin-bottom: 0.5rem;
+  color: #c5c6c7;
+}
